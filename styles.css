@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  background-color: #f0f8ff;
+}
+input#display {
+  width: 200px;
+  font-size: 20px;
+  text-align: right;
+  margin-bottom: 10px;
+}
+button {
+  padding: 15px;
+  margin: 2px;
+  font-size: 18px;
+  width: 45px;
+  cursor: pointer;
+}
